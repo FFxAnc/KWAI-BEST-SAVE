@@ -1,5 +1,5 @@
 {
-  "enabled": true,
+  "enabled": false,
   "maintenance_msg": "App maintenance chal raha hai. Thodi der baad try karein.",
   "min_version_code": 1,
   "update_url": "https://github.com/FFxAnc/KWAI-BEST-SAVE/releases/download/v1.0/KWAI.SAVE.apk",
