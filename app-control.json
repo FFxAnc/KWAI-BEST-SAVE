@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "maintenance_msg": "App maintenance chal raha hai. Thodi der baad try karein.",
+  "min_version_code": 1,
+  "update_url": "https://t.me/YOUR_CHANNEL_OR_APK_LINK",
+  "kuaishou_enabled": true,
+  "rednote_enabled": true,
+  "notice": ""
+}
