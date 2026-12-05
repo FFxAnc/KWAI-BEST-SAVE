@@ -2,7 +2,7 @@
   "enabled": true,
   "maintenance_msg": "App maintenance chal raha hai. Thodi der baad try karein.",
   "min_version_code": 1,
-  "update_url": "update_url": " https://github.com/FFxAnc/KWAI-BEST-SAVE/releases/latest/download/app-debug.apk ",
+  "update_url": "update_url": "https://github.com/FFxAnc/KWAI-BEST-SAVE/releases/latest/download/app-debug.apk",
   "kuaishou_enabled": true,
   "rednote_enabled": true,
   "notice": ""
